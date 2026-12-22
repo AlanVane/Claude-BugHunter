@@ -1,3 +1,5 @@
+[简体中文](README.zh-CN.md) | English
+
 ![claude-bughunter banner](assets/banner-v2.svg)
 
 # claude-bughunter

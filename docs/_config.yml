@@ -32,6 +32,7 @@ exclude:
   - disclosed-reports/
   - verification/
   - automation/
+  - zh-CN/ # Chinese translation mirrors — docs links to GitHub, not the Jekyll nav
   - "*.py"
   - ".DS_Store"
 
